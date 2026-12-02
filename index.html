@@ -68,14 +68,18 @@
       <section id="a-propos" class="section section-muted">
         <div class="container narrow">
           <p class="eyebrow">01 — À propos</p>
-          <h2>Donner du sens aux données, avec méthode.</h2>
+          <h2>De la donnée brute à la décision, avec méthode.</h2>
           <p class="section-intro">
-            Issu d'une Licence de Mathématiques, je poursuis un Master Data-Science à l'Université de
-            Montpellier. Mon approche couvre le Machine Learning, la préparation et le nettoyage
-            des données, le Deep Learning et la biostatistique. Je porte une attention
-            particulière à la qualité des données, à l'interprétation statistique et à la clarté des
-            livrables, dans l'optique d'un stage de 4 à 6 mois à partir de mars 2027.
+            Étudiant en Master 2 Statistique et Science des Données à l'Université de Montpellier, issu
+            d'une Licence de Mathématiques, je recherche un stage de fin d'études de 4 à 6 mois à partir
+            de mars 2027, en data science, data analyse, machine learning ou biostatistique. Je suis
+            mobile dans toute la France.
           </p>
+          <ul class="pillars">
+            <li><h3>Préparer</h3><p>Interroger des bases SQL, nettoyer et fiabiliser des données réelles ou multi-sources avec R et Python, en écartant les fuites d'information.</p></li>
+            <li><h3>Modéliser</h3><p>Comparer des approches statistiques, de machine learning et de deep learning, et vérifier leurs hypothèses et leur robustesse.</p></li>
+            <li><h3>Restituer</h3><p>Expliquer les résultats et leurs limites : scores interprétables, applications, rapports reproductibles et affiches.</p></li>
+          </ul>
         </div>
       </section>
 
@@ -94,40 +98,70 @@
             <div class="project-grid">
               <!-- Pour ajouter un projet, dupliquer une carte et remplacer son SVG, son contenu et ses tags. -->
               <article class="project-card">
-                <div class="project-visual" aria-hidden="true">
-                  <svg viewBox="0 0 480 110" role="img"><path class="svg-grid" d="M24 86H456M24 20V86" /><path class="svg-line" d="M32 75C84 73 96 53 138 60S190 78 224 54s47-37 84-26 45 45 116-8" /><circle class="svg-dot" cx="138" cy="60" r="4" /><circle class="svg-dot" cx="308" cy="30" r="4" /></svg>
-                </div>
-                <div class="project-top"><span class="project-index">01</span><a class="project-arrow" href="https://github.com/akram3409/scoring-annulation-rdv-bancaire" target="_blank" rel="noreferrer" aria-label="Voir le projet Scoring d'annulation de rendez-vous clients">↗</a></div>
+                <figure class="project-visual">
+                  <svg viewBox="0 0 480 220" role="img" aria-label="AUPRC sur l'échantillon de test : régression logistique 0,220, forêt aléatoire 0,245, réseau de neurones 0,238, contre 0,144 pour un classifieur aléatoire"><text class="v-text" x="158" y="75" text-anchor="end">Régression logistique</text><rect class="v-fill v-fill-soft" x="170" y="58" width="211.8" height="24" rx="4"/><text class="v-text v-strong" x="389.8" y="75" text-anchor="start">0,220</text><text class="v-text" x="158" y="119" text-anchor="end">Forêt aléatoire</text><rect class="v-fill" x="170" y="102" width="235.6" height="24" rx="4"/><text class="v-text v-strong" x="413.6" y="119" text-anchor="start">0,245</text><text class="v-text" x="158" y="163" text-anchor="end">Réseau de neurones</text><rect class="v-fill v-fill-soft" x="170" y="146" width="229.2" height="24" rx="4"/><text class="v-text v-strong" x="407.2" y="163" text-anchor="start">0,238</text><path class="v-ref" d="M308.3 46V182"/><text class="v-text" x="308.3" y="36" text-anchor="middle">hasard : 0,144</text></svg>
+                  <figcaption>AUPRC sur l'échantillon de test</figcaption>
+                </figure>
+                <div class="project-top"><span class="project-index">01</span></div>
                 <h4>Scoring d'annulation de rendez-vous clients</h4>
-                <p>Modélisation prédictive et calcul d'un score de risque d'annulation de rendez-vous : nettoyage des données, gestion des doublons, valeurs aberrantes et fuites d'information, puis régression logistique et forêt aléatoire.</p>
-                <ul class="tags"><li>R</li><li>Python</li><li>Machine Learning</li><li>Scoring</li></ul>
+                <p>Sur des données réelles de courtage bancaire, score estimant dès la prise de contact le risque qu'un client annule. Préparation en R (31 286 lignes brutes, 6 743 retenues, retrait des fuites d'information), puis comparaison en Python d'une régression logistique, d'une forêt aléatoire et d'un réseau de neurones PyTorch, avec gestion du déséquilibre (14,4 % d'annulations). Les trois modèles sont proches : le score sert à cibler les relances, pas à annuler un créneau.</p>
+                <ul class="tags"><li>R</li><li>Python</li><li>scikit-learn</li><li>PyTorch</li><li>Scoring</li></ul>
+                <p class="project-link"><a href="https://github.com/akram3409/scoring-annulation-rdv-bancaire" target="_blank" rel="noreferrer" aria-label="Voir le projet Scoring d'annulation sur GitHub">Voir sur GitHub ↗</a></p>
               </article>
               <article class="project-card">
-                <div class="project-visual" aria-hidden="true">
-                  <svg viewBox="0 0 480 110" role="img"><circle class="svg-ring" cx="126" cy="54" r="22" /><circle class="svg-ring" cx="126" cy="54" r="8" /><circle class="svg-ring" cx="242" cy="30" r="14" /><circle class="svg-ring" cx="344" cy="72" r="20" /><path class="svg-line" d="M146 44L228 34M145 64L326 70M254 40L330 62" /><path class="svg-grid" d="M390 25l35 0M390 42l28 0M390 59l38 0M390 76l22 0" /></svg>
-                </div>
-                <div class="project-top"><span class="project-index">02</span><a class="project-arrow" href="https://github.com/akram3409/recip_score" target="_blank" rel="noreferrer" aria-label="Voir le projet RecipScore">↗</a></div>
+                <figure class="project-visual">
+                  <svg viewBox="0 0 480 220" role="img" aria-label="Arbre du questionnaire : sans incident de paiement le risque est de 14 % ; avec incident, 42 % si le taux d'endettement est inférieur à 41,7 %, 86 % sinon"><path class="v-edge" d="M200 58V72M200 72H95V88M200 72H320V88M320 130V146M320 146H225V162M320 146H400V162"/><text class="v-text" x="88" y="82" text-anchor="end">non</text><text class="v-text" x="327" y="82" text-anchor="start">oui</text><text class="v-text" x="218" y="158" text-anchor="end">non</text><text class="v-text" x="407" y="158" text-anchor="start">oui</text><rect class="v-box" x="102.0" y="16" width="196" height="42" rx="8"/><text class="v-text v-strong" x="200" y="34" text-anchor="middle">Incidents de paiement ?</text><text class="v-text" x="200" y="50" text-anchor="middle">500 dossiers</text><rect class="v-box v-leaf" x="30.0" y="88" width="130" height="42" rx="8"/><text class="v-text v-strong" x="95" y="106" text-anchor="middle">Risque 14 %</text><text class="v-text" x="95" y="122" text-anchor="middle">1 question</text><rect class="v-box" x="220.0" y="88" width="200" height="42" rx="8"/><text class="v-text v-strong" x="320" y="106" text-anchor="middle">Endettement ≥ 41,7 % ?</text><text class="v-text" x="320" y="122" text-anchor="middle">94 dossiers</text><rect class="v-box v-leaf" x="160.0" y="162" width="130" height="42" rx="8"/><text class="v-text v-strong" x="225" y="180" text-anchor="middle">Risque 42 %</text><text class="v-text" x="225" y="196" text-anchor="middle">2 questions</text><rect class="v-fill" x="335.0" y="162" width="130" height="42" rx="8"/><text class="v-text v-strong v-inv" x="400" y="180" text-anchor="middle">Risque 86 %</text><text class="v-text v-inv" x="400" y="196" text-anchor="middle">2 questions</text></svg>
+                  <figcaption>Arbre obtenu sur la base de crédit</figcaption>
+                </figure>
+                <div class="project-top"><span class="project-index">02</span></div>
+                <h4>SMART-SCORE</h4>
+                <p>Objectif : poser moins de questions sans dégrader la prédiction. Une fonction R générique apprend un arbre de décision (rpart, élagage par la règle du 1-SE) et le transforme en questionnaire adaptatif. Gestion des réponses manquantes, score et règles explicatives, tests automatiques sur trois domaines.</p>
+                <ul class="tags"><li>R</li><li>rpart</li><li>Explicabilité</li><li>Tests</li></ul>
+                <p class="project-link"><a href="https://github.com/akram3409/smart-score" target="_blank" rel="noreferrer" aria-label="Voir le projet SMART-SCORE sur GitHub">Voir sur GitHub ↗</a></p>
+              </article>
+              <article class="project-card">
+                <figure class="project-visual">
+                  <svg viewBox="0 0 480 220" role="img" aria-label="Courbes de Kaplan-Meier de la survie sur 28 jours : 65 % contre 45 % à J7, 34 % contre 26 % à J28"><path class="v-axis" d="M64 26V176H364"/><text class="v-text" x="56" y="180.0" text-anchor="end">0 %</text><text class="v-text" x="56" y="105.0" text-anchor="end">50 %</text><text class="v-text" x="56" y="30.0" text-anchor="end">100 %</text><text class="v-text" x="64.0" y="196" text-anchor="middle">J0</text><text class="v-text" x="139.0" y="196" text-anchor="middle">J7</text><text class="v-text" x="214.0" y="196" text-anchor="middle">J14</text><text class="v-text" x="364.0" y="196" text-anchor="middle">J28</text><path class="v-ref" d="M139.0 26V176"/><path class="v-km v-km-b" d="M64.0 26.0H69.4V33.5H74.7V42.6H85.4V54.6H96.1V63.6H106.9V67.4H117.6V72.1H128.3V75.0H139.0V78.8H149.7V84.1H160.4V88.6H171.1V92.3H181.9V96.0H192.6V102.2H203.3V106.7H214.0V108.9H224.7V110.4H235.4V111.2H246.1V112.7H256.9V114.2H267.6V114.9H278.3V115.7H310.4V116.5H321.1V118.0H353.3V119.5H364.0V124.7"/><path class="v-km v-km-a" d="M64.0 26.0H69.4V44.6H74.7V57.3H85.4V67.8H96.1V79.7H106.9V88.7H117.6V95.4H128.3V101.3H139.0V108.0H149.7V111.0H160.4V112.5H171.1V115.5H181.9V120.0H192.6V124.6H203.3V126.1H214.0V128.3H224.7V130.6H235.4V131.9H246.1V132.7H278.3V134.1H299.7V134.9H321.1V135.6H331.9V136.4H364.0V136.4"/><text class="v-text v-strong v-col" x="372" y="125.7" text-anchor="start">Bicarbonate</text><text class="v-text" x="372" y="145.4" text-anchor="start">Contrôle</text></svg>
+                  <figcaption>Survie sur 28 jours (Kaplan-Meier)</figcaption>
+                </figure>
+                <div class="project-top"><span class="project-index">03</span></div>
+                <h4>Data Science In-Lab — Essai clinique BICAR-ICU</h4>
+                <p>Analyse de survie, à trois, d'un essai randomisé de 400 patients de réanimation : Kaplan-Meier, log-rank, modèles de Cox ajustés, contrôle des risques proportionnels et risques concurrents. Le bénéfice du bicarbonate sur la survie est précoce (HR ajusté de 0,54 [0,40 ; 0,73] jusqu'à J7), puis n'est plus visible. Rapport et affiche scientifique.</p>
+                <ul class="tags"><li>R</li><li>survival</li><li>Modèle de Cox</li><li>Biostatistique</li><li>LaTeX</li></ul>
+                <p class="project-link"><a href="https://github.com/akram3409/bicar-icu-survie" target="_blank" rel="noreferrer" aria-label="Voir le projet BICAR-ICU sur GitHub">Voir sur GitHub ↗</a></p>
+              </article>
+              <article class="project-card">
+                <figure class="project-visual">
+                  <svg viewBox="0 0 480 220" role="img" aria-label="Nombre de recettes par Nutri-Score : A 85, B 245, C 667, D 1788, E 900"><rect class="v-nutri-a" x="62" y="158.4" width="50" height="5.6" rx="4"/><text class="v-text" x="87" y="150.4" text-anchor="middle">85</text><text class="v-text v-strong" x="87" y="188" text-anchor="middle">A</text><rect class="v-nutri-b" x="136" y="147.8" width="50" height="16.2" rx="4"/><text class="v-text" x="161" y="139.8" text-anchor="middle">245</text><text class="v-text v-strong" x="161" y="188" text-anchor="middle">B</text><rect class="v-nutri-c" x="210" y="120.0" width="50" height="44.0" rx="4"/><text class="v-text" x="235" y="112.0" text-anchor="middle">667</text><text class="v-text v-strong" x="235" y="188" text-anchor="middle">C</text><rect class="v-nutri-d" x="284" y="46.0" width="50" height="118.0" rx="4"/><text class="v-text" x="309" y="38.0" text-anchor="middle">1 788</text><text class="v-text v-strong" x="309" y="188" text-anchor="middle">D</text><rect class="v-nutri-e" x="358" y="104.6" width="50" height="59.4" rx="4"/><text class="v-text" x="383" y="96.6" text-anchor="middle">900</text><text class="v-text v-strong" x="383" y="188" text-anchor="middle">E</text><path class="v-axis" d="M50 164H430"/></svg>
+                  <figcaption>Recettes par Nutri-Score</figcaption>
+                </figure>
+                <div class="project-top"><span class="project-index">04</span></div>
                 <h4>RecipScore</h4>
-                <p>Agrégation et nettoyage de données nutritionnelles multi-sources vers un jeu consolidé pour le calcul de Nutri-Score et la recherche de recettes selon les ingrédients disponibles. Maquettes sous Canva et documentation Sphinx.</p>
-                <ul class="tags"><li>Python</li><li>Data Wrangling</li><li>Sphinx</li><li>Canva</li></ul>
+                <p>Site web (Flask), réalisé à quatre, qui calcule le Nutri-Score de recettes et propose les meilleures selon les ingrédients disponibles. Nettoyage et jointure de données USDA et d'une base de recettes, agrégation des nutriments par recette, tests et documentation Sphinx.</p>
+                <ul class="tags"><li>Python</li><li>pandas</li><li>Flask</li><li>Sphinx</li><li>Canva</li></ul>
+                <p class="project-link"><a href="https://github.com/akram3409/recip_score" target="_blank" rel="noreferrer" aria-label="Voir le projet RecipScore sur GitHub">Voir sur GitHub ↗</a></p>
               </article>
               <article class="project-card">
-                <div class="project-visual" aria-hidden="true">
-                  <svg viewBox="0 0 480 110" role="img"><path class="svg-grid" d="M50 86H432M50 86V20" /><path class="svg-line" d="M50 86L242 54 432 20" /><path class="svg-line" d="M50 86L180 26M50 86L330 81" /><circle class="svg-dot" cx="167" cy="54" r="5" /><circle class="svg-dot" cx="202" cy="43" r="4" /><circle class="svg-dot" cx="315" cy="58" r="5" /><circle class="svg-dot" cx="346" cy="45" r="4" /><circle class="svg-dot" cx="365" cy="67" r="4" /></svg>
-                </div>
-                <div class="project-top"><span class="project-index">03</span><a class="project-arrow" href="https://github.com/akram3409/classification-vins-acp-cah-kmeans" target="_blank" rel="noreferrer" aria-label="Voir le projet Analyse sensorielle des vins de Loire">↗</a></div>
+                <figure class="project-visual">
+                  <svg viewBox="0 0 480 220" role="img" aria-label="Plan factoriel 1-2 de l'ACP des 21 vins, colorés selon les 4 classes de la partition"><path class="v-axis" d="M50 129.4H440M302.8 22V188"/><text class="v-text" x="440" y="191.4" text-anchor="end">Dim 1 (51,9 %) →</text><text class="v-text" x="310.8" y="34" text-anchor="start">Dim 2 (18,9 %)</text><circle class="v-c1" cx="308.3" cy="153.4" r="6"/><circle class="v-c1" cx="228.3" cy="171.6" r="6"/><circle class="v-c1" cx="267.1" cy="155.3" r="6"/><circle class="v-c2" cx="104.1" cy="107.9" r="6"/><circle class="v-c3" cx="408.3" cy="128.8" r="6"/><circle class="v-c3" cx="351.3" cy="139.2" r="6"/><circle class="v-c3" cx="371.8" cy="134.6" r="6"/><circle class="v-c1" cx="314.2" cy="104.7" r="6"/><circle class="v-c1" cx="310.2" cy="141.1" r="6"/><circle class="v-c1" cx="255.1" cy="137.6" r="6"/><circle class="v-c3" cx="340.1" cy="118.9" r="6"/><circle class="v-c3" cx="350.5" cy="111.8" r="6"/><circle class="v-c3" cx="386.6" cy="147.4" r="6"/><circle class="v-c3" cx="382.6" cy="140.3" r="6"/><circle class="v-c3" cx="356.2" cy="137.3" r="6"/><circle class="v-c1" cx="321.4" cy="159.6" r="6"/><circle class="v-c3" cx="362.3" cy="141.5" r="6"/><circle class="v-c1" cx="293.3" cy="146.8" r="6"/><circle class="v-c2" cx="81.1" cy="159.7" r="6"/><circle class="v-c4" cx="279.3" cy="43.2" r="6"/><circle class="v-c4" cx="286.5" cy="36.5" r="6"/></svg>
+                  <figcaption>Plan factoriel (1, 2) et 4 classes</figcaption>
+                </figure>
+                <div class="project-top"><span class="project-index">05</span></div>
                 <h4>Analyse sensorielle des vins de Loire</h4>
-                <p>Étude multidimensionnelle sur 21 vins et 29 descripteurs sensoriels quantitatifs, combinant ACP normée, ACP de rang, CAH (Ward) et K-means (k = 4), avec évaluation de la stabilité des partitions (RI / ARI) et rapport LaTeX/PDF.</p>
-                <ul class="tags"><li>R</li><li>ACP</li><li>CAH</li><li>K-means</li><li>LaTeX</li></ul>
+                <p>Segmentation de 21 vins décrits par 29 variables sensorielles : ACP normée (77,7 % d'inertie sur 3 axes), CAH de Ward puis K-means (k = 4). La robustesse est vérifiée par une ACP de rang : CAH identique (ARI = 1), K-means proche (ARI = 0,805).</p>
+                <ul class="tags"><li>R</li><li>FactoMineR</li><li>ACP</li><li>CAH</li><li>K-means</li><li>LaTeX</li></ul>
+                <p class="project-link"><a href="https://github.com/akram3409/classification-vins-acp-cah-kmeans" target="_blank" rel="noreferrer" aria-label="Voir le projet Vins de Loire sur GitHub">Voir sur GitHub ↗</a></p>
               </article>
               <article class="project-card">
-                <div class="project-visual" aria-hidden="true">
-                  <svg viewBox="0 0 480 110" role="img"><rect class="svg-square" x="170" y="24" width="140" height="62" rx="5" /><path class="svg-line" d="M205 24V86M240 24V86M275 24V86M170 45H310M170 66H310M112 35h34v34h-34zM112 35l34 34M146 35l-34 34" /><path class="svg-grid" d="M320 45h70M320 66h46" /></svg>
-                </div>
-                <div class="project-top"><span class="project-index">04</span><a class="project-arrow" href="https://github.com/Karam-Benameur/slitherlink_2526" target="_blank" rel="noreferrer" aria-label="Voir le projet Slitherlink">↗</a></div>
+                <figure class="project-visual">
+                  <svg viewBox="0 0 480 220" role="img" aria-label="Grille Slitherlink 7 par 7 avec sa boucle fermée"><path class="v-loop" d="M149 19h26M175 19h26M253 45h26M279 45h26M305 71h26M149 97h26M201 97h26M227 97h26M279 97h26M305 97h26M175 123h26M253 149h26M175 175h26M175 201h26M201 201h26M227 201h26M149 19v26M201 19v26M149 45v26M201 45v26M253 45v26M305 45v26M149 71v26M201 71v26M253 71v26M331 71v26M175 97v26M279 97v26M201 123v26M279 123v26M201 149v26M253 149v26M175 175v26M253 175v26"/><circle class="v-dot" cx="149" cy="19" r="2"/><circle class="v-dot" cx="175" cy="19" r="2"/><circle class="v-dot" cx="201" cy="19" r="2"/><circle class="v-dot" cx="227" cy="19" r="2"/><circle class="v-dot" cx="253" cy="19" r="2"/><circle class="v-dot" cx="279" cy="19" r="2"/><circle class="v-dot" cx="305" cy="19" r="2"/><circle class="v-dot" cx="331" cy="19" r="2"/><circle class="v-dot" cx="149" cy="45" r="2"/><circle class="v-dot" cx="175" cy="45" r="2"/><circle class="v-dot" cx="201" cy="45" r="2"/><circle class="v-dot" cx="227" cy="45" r="2"/><circle class="v-dot" cx="253" cy="45" r="2"/><circle class="v-dot" cx="279" cy="45" r="2"/><circle class="v-dot" cx="305" cy="45" r="2"/><circle class="v-dot" cx="331" cy="45" r="2"/><circle class="v-dot" cx="149" cy="71" r="2"/><circle class="v-dot" cx="175" cy="71" r="2"/><circle class="v-dot" cx="201" cy="71" r="2"/><circle class="v-dot" cx="227" cy="71" r="2"/><circle class="v-dot" cx="253" cy="71" r="2"/><circle class="v-dot" cx="279" cy="71" r="2"/><circle class="v-dot" cx="305" cy="71" r="2"/><circle class="v-dot" cx="331" cy="71" r="2"/><circle class="v-dot" cx="149" cy="97" r="2"/><circle class="v-dot" cx="175" cy="97" r="2"/><circle class="v-dot" cx="201" cy="97" r="2"/><circle class="v-dot" cx="227" cy="97" r="2"/><circle class="v-dot" cx="253" cy="97" r="2"/><circle class="v-dot" cx="279" cy="97" r="2"/><circle class="v-dot" cx="305" cy="97" r="2"/><circle class="v-dot" cx="331" cy="97" r="2"/><circle class="v-dot" cx="149" cy="123" r="2"/><circle class="v-dot" cx="175" cy="123" r="2"/><circle class="v-dot" cx="201" cy="123" r="2"/><circle class="v-dot" cx="227" cy="123" r="2"/><circle class="v-dot" cx="253" cy="123" r="2"/><circle class="v-dot" cx="279" cy="123" r="2"/><circle class="v-dot" cx="305" cy="123" r="2"/><circle class="v-dot" cx="331" cy="123" r="2"/><circle class="v-dot" cx="149" cy="149" r="2"/><circle class="v-dot" cx="175" cy="149" r="2"/><circle class="v-dot" cx="201" cy="149" r="2"/><circle class="v-dot" cx="227" cy="149" r="2"/><circle class="v-dot" cx="253" cy="149" r="2"/><circle class="v-dot" cx="279" cy="149" r="2"/><circle class="v-dot" cx="305" cy="149" r="2"/><circle class="v-dot" cx="331" cy="149" r="2"/><circle class="v-dot" cx="149" cy="175" r="2"/><circle class="v-dot" cx="175" cy="175" r="2"/><circle class="v-dot" cx="201" cy="175" r="2"/><circle class="v-dot" cx="227" cy="175" r="2"/><circle class="v-dot" cx="253" cy="175" r="2"/><circle class="v-dot" cx="279" cy="175" r="2"/><circle class="v-dot" cx="305" cy="175" r="2"/><circle class="v-dot" cx="331" cy="175" r="2"/><circle class="v-dot" cx="149" cy="201" r="2"/><circle class="v-dot" cx="175" cy="201" r="2"/><circle class="v-dot" cx="201" cy="201" r="2"/><circle class="v-dot" cx="227" cy="201" r="2"/><circle class="v-dot" cx="253" cy="201" r="2"/><circle class="v-dot" cx="279" cy="201" r="2"/><circle class="v-dot" cx="305" cy="201" r="2"/><circle class="v-dot" cx="331" cy="201" r="2"/><text class="v-text v-strong" x="292" y="193" text-anchor="middle">0</text><text class="v-text v-strong" x="240" y="63" text-anchor="middle">1</text><text class="v-text v-strong" x="162" y="141" text-anchor="middle">0</text><text class="v-text v-strong" x="266" y="89" text-anchor="middle">1</text><text class="v-text v-strong" x="266" y="167" text-anchor="middle">2</text><text class="v-text v-strong" x="214" y="37" text-anchor="middle">1</text><text class="v-text v-strong" x="240" y="89" text-anchor="middle">2</text><text class="v-text v-strong" x="162" y="115" text-anchor="middle">2</text><text class="v-text v-strong" x="266" y="141" text-anchor="middle">2</text><text class="v-text v-strong" x="266" y="193" text-anchor="middle">1</text><text class="v-text v-strong" x="318" y="63" text-anchor="middle">2</text><text class="v-text v-strong" x="240" y="193" text-anchor="middle">2</text><text class="v-text v-strong" x="292" y="141" text-anchor="middle">1</text><text class="v-text v-strong" x="214" y="89" text-anchor="middle">2</text><text class="v-text v-strong" x="188" y="37" text-anchor="middle">2</text><text class="v-text v-strong" x="162" y="37" text-anchor="middle">2</text><text class="v-text v-strong" x="318" y="141" text-anchor="middle">0</text><text class="v-text v-strong" x="188" y="63" text-anchor="middle">1</text><text class="v-text v-strong" x="162" y="193" text-anchor="middle">1</text><text class="v-text v-strong" x="214" y="193" text-anchor="middle">1</text><text class="v-text v-strong" x="240" y="141" text-anchor="middle">0</text><text class="v-text v-strong" x="240" y="167" text-anchor="middle">1</text><text class="v-text v-strong" x="266" y="37" text-anchor="middle">1</text><text class="v-text v-strong" x="162" y="63" text-anchor="middle">1</text></svg>
+                  <figcaption>Grille 7 × 7 et sa solution</figcaption>
+                </figure>
+                <div class="project-top"><span class="project-index">06</span></div>
                 <h4>Slitherlink — Application interactive</h4>
-                <p>Application web interactive développée avec R Shiny et un générateur de grilles en C++ via Rcpp, incluant plusieurs niveaux de difficulté, indices et classement des temps.</p>
+                <p>Jeu de logique en R Shiny, développé en binôme. Les grilles sont générées en C++ (Rcpp) par croissance aléatoire d'une région dont le contour forme la boucle, avec un contrôle de connexité. Trois niveaux, indices, chronomètre et classement des temps.</p>
                 <ul class="tags"><li>R</li><li>Shiny</li><li>C++</li><li>Rcpp</li></ul>
+                <p class="project-link"><a href="https://github.com/Karam-Benameur/slitherlink_2526" target="_blank" rel="noreferrer" aria-label="Voir le projet Slitherlink sur GitHub">Voir sur GitHub ↗</a></p>
               </article>
             </div>
           </div>
@@ -136,32 +170,14 @@
             <h3>En cours <span>— Master 2</span></h3>
             <div class="project-grid">
               <article class="project-card">
-                <div class="project-visual" aria-hidden="true">
-                  <svg viewBox="0 0 480 110" role="img"><path class="svg-line" d="M240 22V42M240 42L160 82M240 42L320 82M160 82l-35 0M160 82l0 0M320 82l35 0M320 82l0 0" /><circle class="svg-node" cx="240" cy="22" r="7" /><circle class="svg-node" cx="160" cy="82" r="7" /><circle class="svg-node" cx="320" cy="82" r="7" /><path class="svg-grid" d="M100 48h55M325 48h55" /></svg>
-                </div>
+                <figure class="project-visual">
+                  <svg viewBox="0 0 480 220" role="img" aria-label="Illustration schématique du traitement d'images de fluorescence"><rect class="v-micro" x="46" y="42" width="120" height="120" rx="10"/><circle class="v-glow" cx="101.8" cy="107.3" r="17.9"/><circle class="v-spot" cx="101.8" cy="107.3" r="10.5"/><circle class="v-glow" cx="131.8" cy="66.3" r="11.6"/><circle class="v-spot" cx="131.8" cy="66.3" r="6.8"/><circle class="v-glow" cx="70.0" cy="129.2" r="15.6"/><circle class="v-spot" cx="70.0" cy="129.2" r="9.2"/><circle class="v-glow" cx="63.3" cy="104.5" r="9.1"/><circle class="v-spot" cx="63.3" cy="104.5" r="5.4"/><circle class="v-glow" cx="78.7" cy="79.3" r="8.8"/><circle class="v-spot" cx="78.7" cy="79.3" r="5.2"/><circle class="v-glow" cx="149.8" cy="145.6" r="17.1"/><circle class="v-spot" cx="149.8" cy="145.6" r="10.0"/><circle class="v-glow" cx="124.3" cy="85.7" r="10.8"/><circle class="v-spot" cx="124.3" cy="85.7" r="6.4"/><circle class="v-glow" cx="97.2" cy="132.5" r="12.4"/><circle class="v-spot" cx="97.2" cy="132.5" r="7.3"/><rect class="v-micro" x="180" y="42" width="120" height="120" rx="10"/><circle class="v-glow" cx="235.8" cy="107.3" r="17.9"/><circle class="v-spot" cx="235.8" cy="107.3" r="10.5"/><circle class="v-ring" cx="235.8" cy="107.3" r="14.2"/><circle class="v-glow" cx="265.8" cy="66.3" r="11.6"/><circle class="v-spot" cx="265.8" cy="66.3" r="6.8"/><circle class="v-ring" cx="265.8" cy="66.3" r="9.2"/><circle class="v-glow" cx="204.0" cy="129.2" r="15.6"/><circle class="v-spot" cx="204.0" cy="129.2" r="9.2"/><circle class="v-ring" cx="204.0" cy="129.2" r="12.4"/><circle class="v-glow" cx="197.3" cy="104.5" r="9.1"/><circle class="v-spot" cx="197.3" cy="104.5" r="5.4"/><circle class="v-ring" cx="197.3" cy="104.5" r="7.2"/><circle class="v-glow" cx="212.7" cy="79.3" r="8.8"/><circle class="v-spot" cx="212.7" cy="79.3" r="5.2"/><circle class="v-ring" cx="212.7" cy="79.3" r="7.0"/><circle class="v-glow" cx="283.8" cy="145.6" r="17.1"/><circle class="v-spot" cx="283.8" cy="145.6" r="10.0"/><circle class="v-ring" cx="283.8" cy="145.6" r="13.6"/><circle class="v-glow" cx="258.3" cy="85.7" r="10.8"/><circle class="v-spot" cx="258.3" cy="85.7" r="6.4"/><circle class="v-ring" cx="258.3" cy="85.7" r="8.6"/><circle class="v-glow" cx="231.2" cy="132.5" r="12.4"/><circle class="v-spot" cx="231.2" cy="132.5" r="7.3"/><circle class="v-ring" cx="231.2" cy="132.5" r="9.9"/><rect class="v-micro" x="314" y="42" width="120" height="120" rx="10"/><circle class="v-mask" cx="369.8" cy="107.3" r="14.2"/><circle class="v-mask" cx="399.8" cy="66.3" r="9.2"/><circle class="v-mask" cx="338.0" cy="129.2" r="12.4"/><circle class="v-mask" cx="331.3" cy="104.5" r="7.2"/><circle class="v-mask" cx="346.7" cy="79.3" r="7.0"/><circle class="v-mask" cx="417.8" cy="145.6" r="13.6"/><circle class="v-mask" cx="392.3" cy="85.7" r="8.6"/><circle class="v-mask" cx="365.2" cy="132.5" r="9.9"/><text class="v-text" x="106" y="186" text-anchor="middle">image</text><text class="v-text" x="240" y="186" text-anchor="middle">segmentation</text><text class="v-text" x="374" y="186" text-anchor="middle">mesure</text></svg>
+                  <figcaption>Illustration schématique</figcaption>
+                </figure>
                 <div class="project-top"><span class="status">En cours</span><span class="project-index">01</span></div>
-                <h4>SMART-SCORE</h4>
-                <p>Développement d'une fonction R générique entraînant un arbre de classification (rpart) pour piloter un questionnaire dynamique et adaptatif produisant prédiction, score et explications.</p>
-                <p class="project-link"><a href="https://github.com/akram3409/smart-score" target="_blank" rel="noreferrer">Voir sur GitHub ↗</a></p>
-                <ul class="tags"><li>R</li><li>rpart</li><li>Scoring adaptatif</li></ul>
-              </article>
-              <article class="project-card">
-                <div class="project-visual" aria-hidden="true">
-                  <svg viewBox="0 0 480 110" role="img"><rect class="svg-square" x="92" y="30" width="68" height="52" rx="7" /><rect class="svg-square" x="206" y="30" width="68" height="52" rx="7" /><rect class="svg-square" x="320" y="30" width="68" height="52" rx="7" /><path class="svg-line" d="M160 56h46M274 56h46" /><circle class="svg-dot" cx="126" cy="56" r="8" /><circle class="svg-dot" cx="240" cy="56" r="8" /><circle class="svg-dot" cx="354" cy="56" r="8" /><path class="svg-grid" d="M126 44v24M114 56h24M354 44v24M342 56h24" /></svg>
-                </div>
-                <div class="project-top"><span class="status">En cours</span><span class="project-index">02</span></div>
                 <h4>Clinique des Données (ISDM / Institut Agro) — <em>P. oryzae</em> et ROS</h4>
-                <p>Accompagnement d'un projet de recherche agronomique sur l'accumulation de ROS chez <em>Pyricularia oryzae</em> au contact de bactéries (264 images de fluorescence), incluant l'automatisation du traitement d'images sur ImageJ/Fiji et l'exploration d'un modèle mixte.</p>
+                <p>Accompagnement d'un projet de recherche agronomique sur l'accumulation de ROS chez <em>Pyricularia oryzae</em> au contact de bactéries (264 images de fluorescence) : automatisation du traitement d'images sous ImageJ/Fiji et exploration d'un modèle mixte.</p>
                 <ul class="tags"><li>ImageJ / Fiji</li><li>Modèles mixtes</li><li>Analyse d'images</li></ul>
-              </article>
-              <article class="project-card">
-                <div class="project-visual" aria-hidden="true">
-                  <svg viewBox="0 0 480 110" role="img"><rect class="svg-square" x="54" y="33" width="92" height="45" rx="6" /><rect class="svg-square" x="194" y="33" width="92" height="45" rx="6" /><rect class="svg-square" x="334" y="33" width="92" height="45" rx="6" /><path class="svg-line" d="M146 55h48M286 55h48" /><path class="svg-grid" d="M78 48h44M78 61h30M218 48h44M218 61h30M358 48h44M358 61h32" /></svg>
-                </div>
-                <div class="project-top"><span class="status">En cours</span><span class="project-index">03</span></div>
-                <h4>Data Science In-Lab — Essais cliniques</h4>
-                <p>Travail appliqué sur la structure et l'analyse de données d'essais cliniques : synopsis, CRF annoté, tables d'étude, formulation et test d'hypothèses, restitution par affiche.</p>
-                <ul class="tags"><li>Recherche clinique</li><li>Biostatistique</li><li>Analyse exploratoire</li></ul>
               </article>
             </div>
           </div>
@@ -173,8 +189,8 @@
           <p class="eyebrow">03 — Compétences</p>
           <h2>Une boîte à outils au service de l'analyse.</h2>
           <div class="skills-grid">
-            <div class="skill-block"><span class="skill-number">01</span><h3>Statistique et Modélisation</h3><p>Modèles linéaires et généralisés, tests paramétriques et non paramétriques, analyse multidimensionnelle (ACP, CAH, K-means), arbres de décision, régression logistique, forêts aléatoires, Deep Learning et initiation aux modèles mixtes.</p></div>
-            <div class="skill-block"><span class="skill-number">02</span><h3>Programmation et Data</h3><p>R (tidyverse / dplyr, ggplot2, Shiny, Rcpp), Python, SQL, C++.</p></div>
+            <div class="skill-block"><span class="skill-number">01</span><h3>Statistique et Modélisation</h3><p>Modèles linéaires et généralisés, tests paramétriques et non paramétriques, analyse multidimensionnelle (ACP, CAH, K-means), arbres de décision, régression logistique, forêts aléatoires, Deep Learning (réseaux de neurones), analyse de survie et initiation aux modèles mixtes.</p></div>
+            <div class="skill-block"><span class="skill-number">02</span><h3>Programmation et Data</h3><p>Python (pandas, scikit-learn, PyTorch), R (tidyverse / dplyr, ggplot2, Shiny, Rcpp, rpart, survival), SQL, C++.</p></div>
             <div class="skill-block"><span class="skill-number">03</span><h3>Outils et Documentation</h3><p>Git / GitHub, LaTeX, Sphinx, ImageJ / Fiji, Canva.</p></div>
           </div>
         </div>
